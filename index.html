@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dustline</title>
+<meta name="description" content="Dustline: a top-down open-world shooter. Clear raider camps, work for the militia, ride motorbikes across the valley.">
+<style>
+  :root {
+    --bg: #14120f;
+    --panel: #1d1b17;
+    --line: #3a362e;
+    --sand: #d8b77e;
+    --acc: #ff5a1f;
+    --txt: #f1e9da;
+    --dim: #b4a994;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--txt); }
+  body { font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  a { color: var(--sand); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header.hero {
+    position: relative;
+    min-height: 560px;
+    display: flex;
+    align-items: flex-end;
+    background:
+      linear-gradient(90deg, rgba(20,18,15,.92) 0%, rgba(20,18,15,.72) 42%, rgba(20,18,15,.15) 75%),
+      linear-gradient(180deg, rgba(20,18,15,0) 55%, var(--bg) 100%),
+      url("img/hero.jpg") center / cover no-repeat;
+    border-bottom: 1px solid var(--line);
+  }
+  .hero .wrap { padding-top: 120px; padding-bottom: 56px; }
+  h1 {
+    font-family: Bahnschrift, "Arial Narrow", "Segoe UI", sans-serif;
+    font-weight: 700;
+    font-size: clamp(56px, 10vw, 104px);
+    line-height: .95;
+    letter-spacing: .01em;
+    color: var(--sand);
+    margin: 0 0 16px;
+    text-shadow: 0 2px 24px rgba(0,0,0,.6);
+  }
+  .lead { font-size: 19px; max-width: 620px; margin: 0 0 32px; color: var(--txt); text-shadow: 0 1px 8px rgba(0,0,0,.8); }
+  .cta { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    min-height: 48px; padding: 12px 24px; border-radius: 8px;
+    font-weight: 600; font-size: 17px; text-decoration: none;
+    border: 1px solid #4a453b; background: #2a2721; color: var(--txt);
+  }
+  .btn:hover { background: #35312a; }
+  .btn:focus-visible { outline: 2px solid var(--sand); outline-offset: 2px; }
+  .btn.primary { background: var(--acc); border-color: var(--acc); color: #1a0d05; }
+  .btn.primary:hover { background: #ff6d38; }
+  .note { color: var(--dim); font-size: 14px; margin: 16px 0 0; }
+
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  h2 {
+    font-family: Bahnschrift, "Arial Narrow", "Segoe UI", sans-serif;
+    font-size: 32px; color: var(--sand); margin: 0 0 24px; font-weight: 700;
+  }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px 24px; }
+  .card h3 { margin: 0 0 8px; font-size: 18px; }
+  .card p { margin: 0; color: var(--dim); font-size: 15px; }
+
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; display: block; border-radius: 10px; border: 1px solid var(--line); }
+  .shots figcaption { color: var(--dim); font-size: 14px; margin-top: 8px; }
+
+  table { border-collapse: collapse; width: 100%; max-width: 720px; }
+  td { padding: 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td:first-child { width: 160px; padding-right: 16px; }
+  kbd {
+    font: 600 13px/1 "Segoe UI", sans-serif; color: var(--sand);
+    border: 1px solid #4a453b; border-bottom-width: 2px; border-radius: 4px;
+    padding: 4px 7px; background: #24211c; white-space: nowrap;
+  }
+  footer { padding: 32px 0 48px; color: var(--dim); font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Dustline</h1>
+    <p class="lead">A top-down open-world shooter. Raiders hold twelve camps and a stronghold in the valley. Work for the militia settlements that are still standing, ride motorbikes between fights, and keep your fire off your friends.</p>
+    <div class="cta">
+      <a class="btn primary" href="play/">Play in browser</a>
+      <a class="btn" href="Dustline-windows.zip" download>Download for Windows</a>
+    </div>
+    <p class="note">Desktop browser with keyboard and mouse. Runs on integrated graphics; pick Low in the menu if it stutters.</p>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>What's in the valley</h2>
+      <div class="features">
+        <div class="card"><h3>Raider camps</h3><p>Outposts near the start, walled forts and a stronghold farther out. Guards hold the gates and doors; patrols walk the perimeter.</p></div>
+        <div class="card"><h3>Militia settlements</h3><p>Haven, Oasis and Copperwell. Take paid jobs from their quest givers and spend the cash at the trader.</p></div>
+        <div class="card"><h3>Friendly fire</h3><p>Every bullet and blast hurts whoever it reaches. Shoot up the militia and their settlement turns on you.</p></div>
+        <div class="card"><h3>Vehicles</h3><p>Motorbikes, quad bikes and armoured dune buggies, parked or driven by raider and militia patrols. Shoot while you drive, and try not to hit a wall at full speed.</p></div>
+        <div class="card"><h3>Twelve weapons</h3><p>From the Warden 9 pistol to the Longshot bolt rifle and the Thumper grenade launcher. Each has its own model and a description; better ones hide in forts and the trader's back room.</p></div>
+        <div class="card"><h3>Things that explode</h3><p>Propane tanks, fuel barrels, jeeps and fuel trucks chain together. Use them to blow fort gates open.</p></div>
+        <div class="card"><h3>Your pace</h3><p>Easy, Normal or Hard. Health recovers once you are out of the fight, and the game autosaves so you can pick up where you left off.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <div class="shots">
+        <figure><img src="img/settle.jpg" alt="Haven settlement with militia guards, a quest giver and a trader" loading="lazy"><figcaption>Haven: quest giver, trader and guards at the gates.</figcaption></figure>
+        <figure><img src="img/boom.jpg" alt="Explosion inside a walled raider fort" loading="lazy"><figcaption>Fort walls, fuel barrels and a parked motorbike.</figcaption></figure>
+        <figure><img src="img/town.jpg" alt="Abandoned town with trees and buildings" loading="lazy"><figcaption>Towns hide raiders guarding the doors.</figcaption></figure>
+        <figure><img src="img/spawn.jpg" alt="Open desert near the start, with a road and the objective arrow" loading="lazy"><figcaption>The arrow leads to friends first.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Controls</h2>
+      <table>
+        <tr><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td><td>Move. Hold <kbd>Shift</kbd> to sprint.</td></tr>
+        <tr><td>Mouse</td><td>Aim. Left click fires; hold right click to steady your aim. Wheel zooms.</td></tr>
+        <tr><td><kbd>E</kbd></td><td>Open crates, pick up gear, talk, trade, get in or out of vehicles.</td></tr>
+        <tr><td><kbd>Space</kbd></td><td>Brake while riding.</td></tr>
+        <tr><td><kbd>R</kbd></td><td>Reload.</td></tr>
+        <tr><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>Q</kbd></td><td>Weapon slots; Q swaps to your last weapon.</td></tr>
+        <tr><td><kbd>H</kbd> <kbd>G</kbd></td><td>Bandage (stops bleeding), medkit (big heal).</td></tr>
+        <tr><td><kbd>M</kbd> <kbd>Esc</kbd></td><td>Full map, pause.</td></tr>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Dustline · built with Godot 4</div>
+</footer>
+
+</body>
+</html>
